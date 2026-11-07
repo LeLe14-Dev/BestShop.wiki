@@ -24,4 +24,4 @@ Lancez une **première fois** votre serveur pour que le plugin génère les fich
 
 ## 🎈 Félicitations !
 
-Vous avez téléchargé le plugin **BestShop** ! Vous pouvez désormais l'utiliser sur votre serveur minecraft. Découvrez comment bien configuré le plugin [ici](Setup-Procedure.md) !
+Vous avez téléchargé le plugin **BestShop** ! Vous pouvez désormais l'utiliser sur votre serveur minecraft. Découvrez comment bien configuré le plugin [ici](https://github.com/LeLe14-Dev/BestShop/wiki/Setup%E2%80%90Procedure) !
