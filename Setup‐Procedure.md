@@ -1,6 +1,6 @@
 # Comment configurer BestShop ? 🛎️
 
-Une fois le plugin télécharger sur votre serveur minecraft, découvrez comment le configuré ci-dessous ! Si vous n'avez pas encore téléchargé le plugin et vous n'y arrivez pas, consultez [cet article du wiki](Download-Procedure.md).
+Une fois le plugin télécharger sur votre serveur minecraft, découvrez comment le configuré ci-dessous ! Si vous n'avez pas encore téléchargé le plugin et vous n'y arrivez pas, consultez [cet article du wiki](https://github.com/LeLe14-Dev/BestShop/wiki/Download%E2%80%90Procedure).
 
 ## 🎗️ Configuration des Catégories
 
