@@ -6,11 +6,11 @@ BestShop est un plugin **d'admin shop**. Il vous permet de définir des catégor
 
 ## 📊 Catégories & Items
 
-![Main GUI](/assets/main-GUI.png)
+<img width="977" height="224" alt="main-GUI" src="https://github.com/user-attachments/assets/8dab57f2-9fa6-4825-bd4b-409477d5ca6d" />
 
 _Créez des catégories pour classé vos items !_
 
-![Second GUI](/assets/second-GUI.png)
+<img width="509" height="275" alt="second-GUI" src="https://github.com/user-attachments/assets/405515f2-9088-40e1-a47c-fa786a5b57f8" />
 
 _Ajoutez des items à vos catégories ! Définissez un prix d'achat & de vente._
 
@@ -18,7 +18,7 @@ _Ajoutez des items à vos catégories ! Définissez un prix d'achat & de vente._
 
 Configurer **BestShop** set hyper simple ! Rendez-vous dans `plugins/BestShop/config.yml` et **ajoutez / modifiez / supprimez** des catégories et des items.
 
-![Config.YML](/assets/config.png)
+<img width="680" height="845" alt="config" src="https://github.com/user-attachments/assets/32fdedb7-2ca8-4196-9de2-4b1b60004bae" />
 
 ## 🎃 Options de Customisation
 
