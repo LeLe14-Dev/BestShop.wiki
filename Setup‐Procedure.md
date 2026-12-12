@@ -1,6 +1,6 @@
 # Comment configurer BestShop ? 🛎️
 
-Une fois le plugin télécharger sur votre serveur minecraft, découvrez comment le configuré ci-dessous ! Si vous n'avez pas encore téléchargé le plugin et vous n'y arrivez pas, consultez [cet article du wiki](https://github.com/LeLe14-Dev/BestShop/wiki/Download%E2%80%90Procedure).
+Une fois le plugin télécharger sur votre serveur minecraft, découvrez comment le configuré ci-dessous ! Si vous n'avez pas encore téléchargé le plugin et vous n'y arrivez pas, consultez [cet article du wiki](Download-Procedure.md).
 
 ## 🎗️ Configuration des Catégories
 
@@ -14,6 +14,8 @@ Le plugin vous permet de configuré des **catégories d'item**. Elle permettent 
     icon: "BRICK"
 
     position: 1
+
+    permission: true
 ```
 
 - **"blocks**" : C'est le nom de la catégorie. Il ne s'affichera pas de tel sorte dans le menu, mais il permettera de donner une identité à la catégorie.
@@ -23,6 +25,8 @@ Le plugin vous permet de configuré des **catégories d'item**. Elle permettent 
 - **icon** : Cet élément determine l'icone de votre catégorie, cet à dire le block / items qui la représentera. Vous devez impérativement indiqué le nom des items / blocks en **majuscules** avec des underscores (_) à la place des espaces.
 
 - **position** : Le nombre saisi determinera la poisition de la catégorie dans le menu. Vous pouvez placeer vos catégories où vous voulez, même si elles se suivent pas. (Précision pour les développeurs : La première position commence à 1, pas à 0)
+
+- **permission** : Par défaut la valeur est sur _"true"_. Vous pouvez choisir si la catégorie peut être ouverte seulement si le  joueur dispose de cette permission. Si l'option est activée, le plugin générera automatiquement une permission qui suivra la strcture suivante _"bestshop.open.<category_name>"._
 
 ___
 
@@ -43,11 +47,15 @@ categories:
 
     position: 1
 
+    permission: true
+
   "utilities":
     name: "Catégorie ・ Utilitaires"
     icon: "REDSTONE"
 
     position: 2
+
+    permission: true
 ```
 _Ces 2 catégories font partie de la configuration par défaut du plugin. Elles seront automatiquement dans votre fichier._
 
